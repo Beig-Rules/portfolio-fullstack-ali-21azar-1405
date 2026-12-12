@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>علی حسینی | توسعه‌دهنده فول‌استک</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="logo">علی حسینی</div>
+      <ul class="nav-links">
+        <li><a href="#skills">مهارت‌ها</a></li>
+        <li><a href="#projects">پروژه‌ها</a></li>
+        <li><a href="#contact">تماس</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle">حالت تاریک</button>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <h1>ساخت محصولات دیجیتال قابل اعتماد</h1>
+      <p>توسعه‌دهنده فول‌استک با تمرکز روی React، Node.js، PostgreSQL و معماری قابل مقیاس.</p>
+      <a href="#contact" class="btn">درخواست همکاری</a>
+    </div>
+  </section>
+  <section class="section" id="skills">
+    <div class="container">
+      <h2>مهارت‌ها</h2>
+      <div class="grid">
+        <div class="card"><h3>Frontend</h3><p>React, Next.js, TypeScript, Tailwind</p></div>
+        <div class="card"><h3>Backend</h3><p>Node.js, FastAPI, PostgreSQL, Redis</p></div>
+        <div class="card"><h3>DevOps</h3><p>Docker, GitHub Actions, Vercel, AWS</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="projects">
+    <div class="container">
+      <h2>پروژه‌های انتخابی</h2>
+      <div class="grid">
+        <div class="card"><h3>پلتفرم آموزش</h3><p>سیستم آموزش آنلاین با پرداخت و پیشرفت کاربر.</p></div>
+        <div class="card"><h3>داشبورد تحلیل</h3><p>نمایش داده‌های واقعی برای تیم محصول.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <div class="container" style="text-align:center;">
+      <h2>بیاید حرف بزنیم</h2>
+      <a href="mailto:ali@example.com" class="btn">ایمیل</a>
+    </div>
+  </section>
+  <footer><div class="container"><p>© ۱۴۰۵ علی حسینی</p></div></footer>
+  <script>
+    const toggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const saved = localStorage.getItem('theme') || 'light';
+    html.setAttribute('data-theme', saved);
+    toggle.textContent = saved === 'dark' ? 'حالت روشن' : 'حالت تاریک';
+    toggle.addEventListener('click', () => {
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      toggle.textContent = next === 'dark' ? 'حالت روشن' : 'حالت تاریک';
+    });
+  </script>
+</body>
+</html>
